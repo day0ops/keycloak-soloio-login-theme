@@ -4,7 +4,7 @@ services:
       context: .
       dockerfile: Dockerfile
       args:
-        KEYCLOAK_VERSION: ${KEYCLOAK_VERSION:-26.8.2}
+        KEYCLOAK_VERSION: ${KEYCLOAK_VERSION:-26.8.3}
     image: keycloak-custom:local
     ports:
       - "8080:8080"
